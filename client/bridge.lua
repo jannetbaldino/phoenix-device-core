@@ -1,0 +1,3 @@
+-- PRP Device Core (client)
+-- Intentionally minimal right now.
+-- Phone + Tablet resources handle their own NUI.
